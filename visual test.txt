@@ -1,0 +1,47 @@
+local ScreenGui = Instance.new("ScreenGui")
+local Frame = Instance.new("Frame")
+local Title = Instance.new("TextLabel")
+local ForceAccept = Instance.new("TextButton")
+local FreezeVictim = Instance.new("TextButton")
+local Credit = Instance.new("TextLabel")
+local UIS = game:GetService("UserInputService")
+
+ScreenGui.Parent = game.CoreGui
+
+Frame.Parent = ScreenGui
+Frame.BackgroundColor3 = Color3.fromRGB(30,30,30)
+Frame.Size = UDim2.new(0,200,0,150)
+Frame.Position = UDim2.new(0.4,0,0.4,0)
+Frame.Active = true
+Frame.Draggable = true
+
+Title.Parent = Frame
+Title.Size = UDim2.new(1,0,0,30)
+Title.Text = "Control Panel"
+Title.BackgroundColor3 = Color3.fromRGB(50,50,50)
+Title.TextColor3 = Color3.new(1,1,1)
+
+ForceAccept.Parent = Frame
+ForceAccept.Size = UDim2.new(0.8,0,0,30)
+ForceAccept.Position = UDim2.new(0.1,0,0.35,0)
+ForceAccept.Text = "Force Accept"
+
+FreezeVictim.Parent = Frame
+FreezeVictim.Size = UDim2.new(0.8,0,0,30)
+FreezeVictim.Position = UDim2.new(0.1,0,0.6,0)
+FreezeVictim.Text = "Freeze Victim"
+
+Credit.Parent = Frame
+Credit.Size = UDim2.new(1,0,0,20)
+Credit.Position = UDim2.new(0,0,1,-20)
+Credit.Text = "Made by Luis"
+Credit.BackgroundTransparency = 1
+Credit.TextColor3 = Color3.new(1,1,1)
+
+ForceAccept.MouseButton1Click:Connect(function()
+    print("Force Accept activated")
+end)
+
+FreezeVictim.MouseButton1Click:Connect(function()
+    print("Freeze Victim activated")
+end)
